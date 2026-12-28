@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-28T14:44:34.656Z",
+ "generatedAt": "2026-12-28T23:56:34.268Z",
  "count": 80,
  "quotes": {
   "VTBR": {
-   "last": 52.555,
+   "last": 52.21,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "ВТБ ао",
@@ -11,11 +11,11 @@
    "historyMonths": 12,
    "historyBase": 72.47,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -27.48033669104457,
-   "historyAnnualPct": -27.48033669104457
+   "historyPct": -27.956395749965502,
+   "historyAnnualPct": -27.956395749965502
   },
   "SBER": {
-   "last": 273.96,
+   "last": 273.14,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "Сбербанк",
@@ -23,11 +23,11 @@
    "historyMonths": 12,
    "historyBase": 305.2,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -10.235910878112719,
-   "historyAnnualPct": -10.235910878112719
+   "historyPct": -10.504587155963307,
+   "historyAnnualPct": -10.504587155963307
   },
   "YDEX": {
-   "last": 3178,
+   "last": 3179.5,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "ЯНДЕКС",
@@ -35,11 +35,11 @@
    "historyMonths": 12,
    "historyBase": 4192.5,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -24.197972570065595,
-   "historyAnnualPct": -24.197972570065595
+   "historyPct": -24.162194394752532,
+   "historyAnnualPct": -24.162194394752532
   },
   "RU000A10F512": {
-   "last": 273.8,
+   "last": 275.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "iКарРус1P8",
@@ -47,8 +47,8 @@
    "historyMonths": 6,
    "historyBase": 992.2,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -72.40475710542229,
-   "historyAnnualPct": -92.38502569589258
+   "historyPct": -72.26365652086272,
+   "historyAnnualPct": -92.3069525040732
   },
   "RU000A101XN7": {
    "last": 962,
@@ -75,7 +75,7 @@
    "historyAnnualPct": null
   },
   "RU000A10CTJ5": {
-   "last": 891.6,
+   "last": 892.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "БЭЛТИ БОП8",
@@ -83,11 +83,11 @@
    "historyMonths": 12,
    "historyBase": 1009.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -11.714031092187337,
-   "historyAnnualPct": -11.714031092187337
+   "historyPct": -11.654619269234567,
+   "historyAnnualPct": -11.654619269234567
   },
   "RU000A104JQ3": {
-   "last": 270.1,
+   "last": 264.3,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "СамолетP11",
@@ -95,11 +95,11 @@
    "historyMonths": 12,
    "historyBase": 1025,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -73.64878048780487,
-   "historyAnnualPct": -73.64878048780487
+   "historyPct": -74.21463414634147,
+   "historyAnnualPct": -74.21463414634147
   },
   "RU000A10BW96": {
-   "last": 254.8,
+   "last": 253,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "СамолетP18",
@@ -107,11 +107,11 @@
    "historyMonths": 12,
    "historyBase": 1135.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -77.56844792675412,
-   "historyAnnualPct": -77.56844792675412
+   "historyPct": -77.72691258033278,
+   "historyAnnualPct": -77.72691258033278
   },
   "RU000A104FG2": {
-   "last": 839.7,
+   "last": 883.1,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Сегежа2P3R",
@@ -119,11 +119,11 @@
    "historyMonths": 12,
    "historyBase": 973,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -13.699897225077073,
-   "historyAnnualPct": -13.699897225077073
+   "historyPct": -9.239465570400817,
+   "historyAnnualPct": -9.239465570400817
   },
   "RU000A10G1X7": {
-   "last": 980.5,
+   "last": 979.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Сегежа4P1R",
@@ -131,8 +131,8 @@
    "historyMonths": 1,
    "historyBase": 1004.7,
    "historyBaseDate": "2026-11-01",
-   "historyPct": -2.4086792077237074,
-   "historyAnnualPct": -25.36640716095988
+   "historyPct": -2.4683985269234654,
+   "historyAnnualPct": -25.912615209219105
   },
   "RU000A10D491": {
    "last": 606.7,
@@ -147,7 +147,7 @@
    "historyAnnualPct": 14.471698113207566
   },
   "SU26253RMFS3": {
-   "last": 808.27,
+   "last": 807.81,
    "board": "TQOB",
    "kind": "bond",
    "shortname": "ОФЗ 26253",
@@ -155,11 +155,11 @@
    "historyMonths": 12,
    "historyBase": 930,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -13.089247311827956,
-   "historyAnnualPct": -13.089247311827956
+   "historyPct": -13.138709677419358,
+   "historyAnnualPct": -13.138709677419358
   },
   "RU000A10EXF1": {
-   "last": 27.2,
+   "last": 27.4,
    "board": "TQRD",
    "kind": "bond",
    "shortname": "ГрупПроБ03",
@@ -167,11 +167,11 @@
    "historyMonths": 3,
    "historyBase": 88.4,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -69.23076923076923,
-   "historyAnnualPct": -99.10367284058681
+   "historyPct": -69.00452488687783,
+   "historyAnnualPct": -99.07701808557484
   },
   "RU000A10DDG3": {
-   "last": 812.8,
+   "last": 804,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Динтег01",
@@ -179,11 +179,11 @@
    "historyMonths": 12,
    "historyBase": 999.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -18.71187118711871,
-   "historyAnnualPct": -18.71187118711871
+   "historyPct": -19.591959195919596,
+   "historyAnnualPct": -19.591959195919596
   },
   "RU000A10CCG7": {
-   "last": 368,
+   "last": 365.1,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "iКарРус1P7",
@@ -191,11 +191,11 @@
    "historyMonths": 12,
    "historyBase": 982,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -62.52545824847251,
-   "historyAnnualPct": -62.52545824847251
+   "historyPct": -62.82077393075356,
+   "historyAnnualPct": -62.82077393075356
   },
   "RU000A10EAQ6": {
-   "last": 460,
+   "last": 452.5,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "КРОНОС01",
@@ -203,11 +203,11 @@
    "historyMonths": 6,
    "historyBase": 979.1,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -53.01807782657543,
-   "historyAnnualPct": -77.92698988890277
+   "historyPct": -53.78408742722909,
+   "historyAnnualPct": -78.64089425065995
   },
   "RU000A10CU97": {
-   "last": 836.5,
+   "last": 839,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ЛТрейд1P12",
@@ -215,11 +215,11 @@
    "historyMonths": 12,
    "historyBase": 1039.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -19.559573035868837,
-   "historyAnnualPct": -19.559573035868837
+   "historyPct": -19.3191653043562,
+   "historyAnnualPct": -19.3191653043562
   },
   "RU000A10BFP3": {
-   "last": 888.7,
+   "last": 900,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "МВ ФИН 1Р6",
@@ -227,11 +227,11 @@
    "historyMonths": 12,
    "historyBase": 1071.4,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -17.052454732126186,
-   "historyAnnualPct": -17.052454732126186
+   "historyPct": -15.997759940265077,
+   "historyAnnualPct": -15.997759940265077
   },
   "RU000A10B461": {
-   "last": 994,
+   "last": 990.5,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "NSKATD-03",
@@ -239,11 +239,11 @@
    "historyMonths": 12,
    "historyBase": 1091.1,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -8.89927596004032,
-   "historyAnnualPct": -8.89927596004032
+   "historyPct": -9.220053157364116,
+   "historyAnnualPct": -9.220053157364116
   },
   "RU000A10AZN8": {
-   "last": 994.7,
+   "last": 997,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Органик1Р1",
@@ -251,11 +251,11 @@
    "historyMonths": 12,
    "historyBase": 1200,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -17.108333333333327,
-   "historyAnnualPct": -17.108333333333327
+   "historyPct": -16.916666666666668,
+   "historyAnnualPct": -16.916666666666668
   },
   "RU000A10CU30": {
-   "last": 633,
+   "last": 691.8,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Патриот1Р2",
@@ -263,11 +263,11 @@
    "historyMonths": 12,
    "historyBase": 1019.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -37.935091675654476,
-   "historyAnnualPct": -37.935091675654476
+   "historyPct": -32.169820570644184,
+   "historyAnnualPct": -32.169820570644184
   },
   "RU000A10FC88": {
-   "last": 471.5,
+   "last": 464.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Патриот1Р3",
@@ -275,11 +275,11 @@
    "historyMonths": 3,
    "historyBase": 719.5,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -34.4683808200139,
-   "historyAnnualPct": -81.55818779659467
+   "historyPct": -35.38568450312718,
+   "historyAnnualPct": -82.56929344437395
   },
   "RU000A10B495": {
-   "last": 1018.3,
+   "last": 1018.5,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РЖД 1Р-41R",
@@ -287,11 +287,11 @@
    "historyMonths": 12,
    "historyBase": 1055.2,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -3.4969673995451145,
-   "historyAnnualPct": -3.4969673995451145
+   "historyPct": -3.4780136467020495,
+   "historyAnnualPct": -3.4780136467020495
   },
   "RU000A10F850": {
-   "last": 959.6,
+   "last": 957.4,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РОЛЬФ 1Р09",
@@ -299,11 +299,11 @@
    "historyMonths": 6,
    "historyBase": 989.8,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -3.0511214386744756,
-   "historyAnnualPct": -6.009149457013563
+   "historyPct": -3.2733885633461246,
+   "historyAnnualPct": -6.4396263998257925
   },
   "RU000A10FV44": {
-   "last": 1005.5,
+   "last": 1003,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РСХБ2Р08",
@@ -311,11 +311,11 @@
    "historyMonths": 3,
    "historyBase": 1039.3,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -3.2521889733474363,
-   "historyAnnualPct": -12.387799052933158
+   "historyPct": -3.492735495044741,
+   "historyAnnualPct": -13.255884518637927
   },
   "RU000A10C758": {
-   "last": 676.5,
+   "last": 671.1,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РКС2Р6",
@@ -323,11 +323,11 @@
    "historyMonths": 12,
    "historyBase": 1007.7,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -32.866924679964285,
-   "historyAnnualPct": -32.866924679964285
+   "historyPct": -33.40279845192021,
+   "historyAnnualPct": -33.40279845192021
   },
   "RU000A10E6S8": {
-   "last": 698.1,
+   "last": 701.6,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РКС2Р7",
@@ -335,11 +335,11 @@
    "historyMonths": 6,
    "historyBase": 1026.7,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -32.00545436836466,
-   "historyAnnualPct": -53.76741764347459
+   "historyPct": -31.664556345573192,
+   "historyAnnualPct": -53.30267140552658
   },
   "RU000A10BBG1": {
-   "last": 727.36,
+   "last": 732.8,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ТЕХЛиз 1P7",
@@ -347,11 +347,11 @@
    "historyMonths": 12,
    "historyBase": 1034.7,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -29.703295641248673,
-   "historyAnnualPct": -29.703295641248673
+   "historyPct": -29.177539383396155,
+   "historyAnnualPct": -29.177539383396155
   },
   "RU000A10GBM8": {
-   "last": 1020.8,
+   "last": 1021.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ТомОб34079",
@@ -359,11 +359,11 @@
    "historyMonths": 1,
    "historyBase": 1019.9,
    "historyBaseDate": "2026-11-01",
-   "historyPct": 0.08824394548485603,
-   "historyAnnualPct": 1.0640819092713416
+   "historyPct": 0.1960976566329986,
+   "historyAnnualPct": 2.3787183434083037
   },
   "AKGD": {
-   "last": 210,
+   "last": 209.58,
    "board": "TQBR",
    "kind": "fund",
    "shortname": "AKGD ETF",
@@ -371,11 +371,11 @@
    "historyMonths": 3,
    "historyBase": 265.51,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -20.906933825467966,
-   "historyAnnualPct": -60.86605339918412
+   "historyPct": -21.065119957817025,
+   "historyAnnualPct": -61.17818700893236
   },
   "AKMB": {
-   "last": 1.9818,
+   "last": 1.9872,
    "board": "TQBR",
    "kind": "fund",
    "shortname": "ETF AKMB",
@@ -383,11 +383,11 @@
    "historyMonths": 3,
    "historyBase": 1.9874,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -0.28177518365704035,
-   "historyAnnualPct": -1.122345841947081
+   "historyPct": -0.010063399416326835,
+   "historyAnnualPct": -0.04024752175249002
   },
   "GLDRUB_TOM": {
-   "last": 9453,
+   "last": 9458.5,
    "board": "CETS",
    "kind": "metal",
    "shortname": "GLDRUB_TOM",
@@ -395,11 +395,11 @@
    "historyMonths": 12,
    "historyBase": 10557,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -10.457516339869278,
-   "historyAnnualPct": -10.457516339869278
+   "historyPct": -10.405418205929717,
+   "historyAnnualPct": -10.405418205929717
   },
   "PLDRUB_TOM": {
-   "last": 2456.1,
+   "last": 2456,
    "board": "CETS",
    "kind": "metal",
    "shortname": "PLDRUB_TOM",
@@ -407,11 +407,11 @@
    "historyMonths": 12,
    "historyBase": 3585,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -31.489539748953977,
-   "historyAnnualPct": -31.489539748953977
+   "historyPct": -31.492329149232912,
+   "historyAnnualPct": -31.492329149232912
   },
   "LQDT": {
-   "last": 2.1684,
+   "last": 2.1683,
    "board": "TQBR",
    "kind": "fund",
    "shortname": "LQDT ETF",
@@ -419,11 +419,11 @@
    "historyMonths": 3,
    "historyBase": 2.0749,
    "historyBaseDate": "2026-09-01",
-   "historyPct": 4.506241264639277,
-   "historyAnnualPct": 19.280351894019798
+   "historyPct": 4.501421755265311,
+   "historyAnnualPct": 19.258350030732842
   },
   "VSEH": {
-   "last": 75.54,
+   "last": 75.27,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "ВИ.ру",
@@ -431,11 +431,11 @@
    "historyMonths": 12,
    "historyBase": 70.29,
    "historyBaseDate": "2025-12-01",
-   "historyPct": 7.4690567648314055,
-   "historyAnnualPct": 7.4690567648314055
+   "historyPct": 7.084933845497221,
+   "historyAnnualPct": 7.084933845497221
   },
   "X5": {
-   "last": 1900,
+   "last": 1903,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "КЦ ИКС 5",
@@ -443,11 +443,11 @@
    "historyMonths": 12,
    "historyBase": 2712,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -29.941002949852503,
-   "historyAnnualPct": -29.941002949852503
+   "historyPct": -29.83038348082596,
+   "historyAnnualPct": -29.83038348082596
   },
   "MGTSP": {
-   "last": 1286,
+   "last": 1318,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "МГТС-4ап",
@@ -455,11 +455,11 @@
    "historyMonths": 12,
    "historyBase": 778,
    "historyBaseDate": "2025-12-01",
-   "historyPct": 65.29562982005142,
-   "historyAnnualPct": 65.29562982005142
+   "historyPct": 69.40874035989717,
+   "historyAnnualPct": 69.40874035989717
   },
   "MAGN": {
-   "last": 18.27,
+   "last": 18.205,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "ММК",
@@ -467,11 +467,11 @@
    "historyMonths": 12,
    "historyBase": 26.61,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -31.34160090191658,
-   "historyAnnualPct": -31.34160090191658
+   "historyPct": -31.585869973694102,
+   "historyAnnualPct": -31.585869973694102
   },
   "MTSS": {
-   "last": 165.15,
+   "last": 165.45,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "МТС-ао",
@@ -479,11 +479,11 @@
    "historyMonths": 12,
    "historyBase": 215,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -23.1860465116279,
-   "historyAnnualPct": -23.1860465116279
+   "historyPct": -23.046511627906984,
+   "historyAnnualPct": -23.046511627906984
   },
   "BELU": {
-   "last": 240.6,
+   "last": 241.6,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "НоваБев ао",
@@ -491,11 +491,11 @@
    "historyMonths": 12,
    "historyBase": 430,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -44.04651162790698,
-   "historyAnnualPct": -44.04651162790698
+   "historyPct": -43.81395348837209,
+   "historyAnnualPct": -43.81395348837209
   },
   "LEAS": {
-   "last": 691.9,
+   "last": 694,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "Европлан",
@@ -503,11 +503,11 @@
    "historyMonths": 12,
    "historyBase": 583.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": 18.496317862647714,
-   "historyAnnualPct": 18.496317862647714
+   "historyPct": 18.855968487754748,
+   "historyAnnualPct": 18.855968487754748
   },
   "TATNP": {
-   "last": 542.5,
+   "last": 543,
    "board": "TQBR",
    "kind": "stock",
    "shortname": "Татнфт 3ап",
@@ -515,11 +515,11 @@
    "historyMonths": 12,
    "historyBase": 555.4,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -2.322650342095778,
-   "historyAnnualPct": -2.322650342095778
+   "historyPct": -2.2326251350378024,
+   "historyAnnualPct": -2.2326251350378024
   },
   "RU000A10FQB1": {
-   "last": 274,
+   "last": 275.7,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "iКарРус1P9",
@@ -527,11 +527,11 @@
    "historyMonths": 3,
    "historyBase": 971.3,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -71.7903840214146,
-   "historyAnnualPct": -99.36673031827934
+   "historyPct": -71.61536085658395,
+   "historyAnnualPct": -99.35086726673852
   },
   "RU000A10AG48": {
-   "last": 432.1,
+   "last": 437.8,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "АПРИ 2Р8",
@@ -539,11 +539,11 @@
    "historyMonths": 12,
    "historyBase": 1011.6,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -57.2854883353104,
-   "historyAnnualPct": -57.2854883353104
+   "historyPct": -56.72202451561883,
+   "historyAnnualPct": -56.72202451561883
   },
   "RU000A10AUG3": {
-   "last": 441.2,
+   "last": 443.3,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "АПРИ 2Р7",
@@ -551,11 +551,11 @@
    "historyMonths": 12,
    "historyBase": 1059.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -58.37343145579772,
-   "historyAnnualPct": -58.37343145579772
+   "historyPct": -58.175299556561946,
+   "historyAnnualPct": -58.175299556561946
   },
   "RU000A10CM06": {
-   "last": 438.7,
+   "last": 449.7,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "АПРИ 2Р11",
@@ -563,11 +563,11 @@
    "historyMonths": 12,
    "historyBase": 1024.3,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -57.170750756614275,
-   "historyAnnualPct": -57.170750756614275
+   "historyPct": -56.096846626964755,
+   "historyAnnualPct": -56.096846626964755
   },
   "RU000A10ERC0": {
-   "last": 400.5,
+   "last": 401.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "АПРИ 2Р14",
@@ -575,11 +575,11 @@
    "historyMonths": 6,
    "historyBase": 967.6,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -58.60892930963209,
-   "historyAnnualPct": -82.86779267104966
+   "historyPct": -58.46424142207525,
+   "historyAnnualPct": -82.74780759356351
   },
   "RU000A10EJR5": {
-   "last": 586,
+   "last": 590.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "АРЛФ1Р01",
@@ -587,8 +587,8 @@
    "historyMonths": 6,
    "historyBase": 1009.6,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -41.957210776545175,
-   "historyAnnualPct": -66.31034619161595
+   "historyPct": -41.54120443740095,
+   "historyAnnualPct": -65.8256922137025
   },
   "RU000A10B3S8": {
    "last": 1008,
@@ -603,7 +603,7 @@
    "historyAnnualPct": -5.723905723905731
   },
   "RU000A10B2U6": {
-   "last": 730.9,
+   "last": 722.5,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Баррель01",
@@ -611,11 +611,11 @@
    "historyMonths": 12,
    "historyBase": 1005,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -27.27363184079602,
-   "historyAnnualPct": -27.27363184079602
+   "historyPct": -28.109452736318406,
+   "historyAnnualPct": -28.109452736318406
   },
   "RU000A10AS28": {
-   "last": 975,
+   "last": 971.8,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "БинФарм1P4",
@@ -623,11 +623,11 @@
    "historyMonths": 12,
    "historyBase": 1061.3,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -8.131536794497308,
-   "historyAnnualPct": -8.131536794497308
+   "historyPct": -8.433053801941014,
+   "historyAnnualPct": -8.433053801941014
   },
   "RU000A10BFX7": {
-   "last": 269.6,
+   "last": 269,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "СамолетP16",
@@ -635,11 +635,11 @@
    "historyMonths": 12,
    "historyBase": 1157.4,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -76.7064109210299,
-   "historyAnnualPct": -76.7064109210299
+   "historyPct": -76.75825125280802,
+   "historyAnnualPct": -76.75825125280802
   },
   "RU000A10CB66": {
-   "last": 841.6,
+   "last": 851.1,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Сегежа3P6R",
@@ -647,11 +647,11 @@
    "historyMonths": 12,
    "historyBase": 1020.2,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -17.506371299745147,
-   "historyAnnualPct": -17.506371299745147
+   "historyPct": -16.57518133699275,
+   "historyAnnualPct": -16.57518133699275
   },
   "RU000A1094F2": {
-   "last": 1005,
+   "last": 1003,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ЧеркизБ1P7",
@@ -659,11 +659,11 @@
    "historyMonths": 12,
    "historyBase": 998.5,
    "historyBaseDate": "2025-12-01",
-   "historyPct": 0.6509764646970506,
-   "historyAnnualPct": 0.6509764646970506
+   "historyPct": 0.4506760140210231,
+   "historyAnnualPct": 0.4506760140210231
   },
   "RU000A10ENA3": {
-   "last": 903,
+   "last": 894.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Йуми Б01",
@@ -671,11 +671,11 @@
    "historyMonths": 6,
    "historyBase": 998.2,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -9.537166900420758,
-   "historyAnnualPct": -18.164758275976702
+   "historyPct": -10.3486275295532,
+   "historyAnnualPct": -19.626314141652134
   },
   "RU000A10F6J6": {
-   "last": 830.1,
+   "last": 831.8,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Кеарли 1Р2",
@@ -683,11 +683,11 @@
    "historyMonths": 6,
    "historyBase": 993.4,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -16.43849406080129,
-   "historyAnnualPct": -30.17474725173259
+   "historyPct": -16.267364606402257,
+   "historyAnnualPct": -29.888457700428226
   },
   "RU000A10B0R6": {
-   "last": 674.9,
+   "last": 689.4,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Кокс01Р2",
@@ -695,11 +695,11 @@
    "historyMonths": 12,
    "historyBase": 1027.4,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -34.30990850691066,
-   "historyAnnualPct": -34.30990850691066
+   "historyPct": -32.89857893712285,
+   "historyAnnualPct": -32.89857893712285
   },
   "RU000A10F9N2": {
-   "last": 619.2,
+   "last": 615,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ЛКПРОГР-02",
@@ -707,11 +707,11 @@
    "historyMonths": 6,
    "historyBase": 1001.4,
    "historyBaseDate": "2026-06-01",
-   "historyPct": -38.16656680647094,
-   "historyAnnualPct": -61.766265395013775
+   "historyPct": -38.58597962852007,
+   "historyAnnualPct": -62.28318101811448
   },
   "RU000A10BPX6": {
-   "last": 982.9,
+   "last": 990.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Спектр01",
@@ -719,11 +719,11 @@
    "historyMonths": 12,
    "historyBase": 996.5,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -1.364776718514804,
-   "historyAnnualPct": -1.364776718514804
+   "historyPct": -0.5619668840943337,
+   "historyAnnualPct": -0.5619668840943337
   },
   "RU000A10FSE1": {
-   "last": 460.2,
+   "last": 499.9,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "МеталТрБ01",
@@ -731,11 +731,11 @@
    "historyMonths": 3,
    "historyBase": 955,
    "historyBaseDate": "2026-09-01",
-   "historyPct": -51.811518324607334,
-   "historyAnnualPct": -94.60771334902242
+   "historyPct": -47.65445026178011,
+   "historyAnnualPct": -92.49208995266645
   },
   "RU000A10ADD6": {
-   "last": 964.7,
+   "last": 968,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "NSKATD-02",
@@ -743,8 +743,8 @@
    "historyMonths": 12,
    "historyBase": 1124,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -14.172597864768676,
-   "historyAnnualPct": -14.172597864768676
+   "historyPct": -13.87900355871886,
+   "historyAnnualPct": -13.87900355871886
   },
   "RU000A10AHE5": {
    "last": null,
@@ -759,7 +759,7 @@
    "historyAnnualPct": null
   },
   "RU000A10AYF7": {
-   "last": 1006,
+   "last": 1007.4,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "НовТех1Р4",
@@ -767,11 +767,11 @@
    "historyMonths": 12,
    "historyBase": 1060.5,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -5.139085337105143,
-   "historyAnnualPct": -5.139085337105143
+   "historyPct": -5.007072135785007,
+   "historyAnnualPct": -5.007072135785007
   },
   "RU000A10B2D2": {
-   "last": 766.6,
+   "last": 806.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Патриот1Р1",
@@ -779,11 +779,11 @@
    "historyMonths": 12,
    "historyBase": 1091.7,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -29.77924338188147,
-   "historyAnnualPct": -29.77924338188147
+   "historyPct": -26.151873225245026,
+   "historyAnnualPct": -26.151873225245026
   },
   "RU000A10CS83": {
-   "last": 639,
+   "last": 630.7,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Органик1Р2",
@@ -791,8 +791,8 @@
    "historyMonths": 12,
    "historyBase": 1012.1,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -36.86394625037052,
-   "historyAnnualPct": -36.86394625037052
+   "historyPct": -37.68402331785396,
+   "historyAnnualPct": -37.68402331785396
   },
   "SU26238RMFS4": {
    "last": 493.78,
@@ -807,7 +807,7 @@
    "historyAnnualPct": -16.15784290420078
   },
   "SU26250RMFS9": {
-   "last": 768,
+   "last": 768.46,
    "board": "TQOB",
    "kind": "bond",
    "shortname": "ОФЗ 26250",
@@ -815,11 +815,11 @@
    "historyMonths": 12,
    "historyBase": 875.45,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -12.273687817693757,
-   "historyAnnualPct": -12.273687817693757
+   "historyPct": -12.221143411959567,
+   "historyAnnualPct": -12.221143411959567
   },
   "RU000A10BP87": {
-   "last": 691.41,
+   "last": 699.295,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ПИР 1P3",
@@ -827,11 +827,11 @@
    "historyMonths": 12,
    "historyBase": 1035,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -33.197101449275365,
-   "historyAnnualPct": -33.197101449275365
+   "historyPct": -32.43526570048309,
+   "historyAnnualPct": -32.43526570048309
   },
   "RU000A1055Y4": {
-   "last": 937.8,
+   "last": 939.1,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ПочтаР2P04",
@@ -839,11 +839,11 @@
    "historyMonths": 12,
    "historyBase": 890,
    "historyBaseDate": "2025-12-01",
-   "historyPct": 5.37078651685392,
-   "historyAnnualPct": 5.37078651685392
+   "historyPct": 5.516853932584276,
+   "historyAnnualPct": 5.516853932584276
   },
   "RU000A1099W6": {
-   "last": 995.9,
+   "last": 996.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ЕДА-01",
@@ -851,8 +851,8 @@
    "historyMonths": 12,
    "historyBase": 1004.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -0.8956115036321988,
-   "historyAnnualPct": -0.8956115036321988
+   "historyPct": -0.8657577868444566,
+   "historyAnnualPct": -0.8657577868444566
   },
   "RU000A10F6V1": {
    "last": 400,
@@ -867,7 +867,7 @@
    "historyAnnualPct": -83.46200171631347
   },
   "RU000A10ASE2": {
-   "last": 1002,
+   "last": 1000.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РОЛЬФ 1Р07",
@@ -875,11 +875,11 @@
    "historyMonths": 12,
    "historyBase": 1074.8,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -6.773353181987341,
-   "historyAnnualPct": -6.773353181987341
+   "historyPct": -6.940826200223293,
+   "historyAnnualPct": -6.940826200223293
   },
   "RU000A10DD97": {
-   "last": 312,
+   "last": 304.8,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Росинтер02",
@@ -887,8 +887,8 @@
    "historyMonths": 12,
    "historyBase": 1000.2,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -68.80623875224956,
-   "historyAnnualPct": -68.80623875224956
+   "historyPct": -69.5260947810438,
+   "historyAnnualPct": -69.5260947810438
   },
   "RU000A0JXZB2": {
    "last": 988.5,
@@ -903,7 +903,7 @@
    "historyAnnualPct": -1.0510510510510551
   },
   "RU000A10D3S6": {
-   "last": 988.7,
+   "last": 989.5,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "Селигдар6Р",
@@ -911,11 +911,11 @@
    "historyMonths": 12,
    "historyBase": 1021.9,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -3.248850181035323,
-   "historyAnnualPct": -3.248850181035323
+   "historyPct": -3.170564634504347,
+   "historyAnnualPct": -3.170564634504347
   },
   "RU000A10BQM7": {
-   "last": 778.7,
+   "last": 758.2,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "РКС2Р5",
@@ -923,11 +923,11 @@
    "historyMonths": 12,
    "historyBase": 1078.1,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -27.771078749652155,
-   "historyAnnualPct": -27.771078749652155
+   "historyPct": -29.672572117614315,
+   "historyAnnualPct": -29.672572117614315
   },
   "RU000A10D1J9": {
-   "last": 926.9,
+   "last": 923.3,
    "board": "TQCB",
    "kind": "bond",
    "shortname": "ЭЛРЕШ 1Р2",
@@ -935,11 +935,11 @@
    "historyMonths": 12,
    "historyBase": 1011.3,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -8.345693661623654,
-   "historyAnnualPct": -8.345693661623654
+   "historyPct": -8.701671116384857,
+   "historyAnnualPct": -8.701671116384857
   },
   "AKME": {
-   "last": 168.46,
+   "last": 168.44,
    "board": "TQBR",
    "kind": "fund",
    "shortname": "ETF AKME",
@@ -947,11 +947,11 @@
    "historyMonths": 3,
    "historyBase": 162.42,
    "historyBaseDate": "2026-09-01",
-   "historyPct": 3.718753848048273,
-   "historyAnnualPct": 15.72552530040947
+   "historyPct": 3.70644009358454,
+   "historyAnnualPct": 15.670578170841342
   },
   "SLVRUB_TOM": {
-   "last": 111.2,
+   "last": 111,
    "board": "CETS",
    "kind": "metal",
    "shortname": "SLVRUB_TOM",
@@ -959,8 +959,8 @@
    "historyMonths": 12,
    "historyBase": 143.89,
    "historyBaseDate": "2025-12-01",
-   "historyPct": -22.718743484606286,
-   "historyAnnualPct": -22.718743484606286
+   "historyPct": -22.85773855028146,
+   "historyAnnualPct": -22.85773855028146
   }
  }
 }
