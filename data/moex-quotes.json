@@ -1,14 +1,30 @@
 {
- "generatedAt": "2027-01-01T13:53:57.715Z",
+ "generatedAt": "2027-01-01T21:27:03.987Z",
  "count": 80,
  "quotes": {
   "VTBR": {
-   "stale": true,
-   "error": "This operation was aborted"
+   "last": 52,
+   "board": "TQBR",
+   "kind": "stock",
+   "shortname": "ВТБ ао",
+   "date": "2027-01-01",
+   "historyMonths": 12,
+   "historyBase": 72.22,
+   "historyBaseDate": "2026-01-01",
+   "historyPct": -27.997784547216842,
+   "historyAnnualPct": -27.997784547216842
   },
   "SBER": {
-   "stale": true,
-   "error": "HTTP 404"
+   "last": 275.33,
+   "board": "TQBR",
+   "kind": "stock",
+   "shortname": "Сбербанк",
+   "date": "2027-01-01",
+   "historyMonths": 12,
+   "historyBase": 299.9,
+   "historyBaseDate": "2026-01-01",
+   "historyPct": -8.192730910303435,
+   "historyAnnualPct": -8.192730910303435
   },
   "YDEX": {
    "last": 3155,
@@ -484,11 +500,11 @@
    "kind": "stock",
    "shortname": "Европлан",
    "date": "2027-01-01",
-   "historyMonths": 6,
-   "historyBase": 669,
-   "historyBaseDate": "2026-07-01",
-   "historyPct": 4.678624813153953,
-   "historyAnnualPct": 9.576144927730512
+   "historyMonths": 12,
+   "historyBase": 546.3,
+   "historyBaseDate": "2026-01-01",
+   "historyPct": 28.1896393922753,
+   "historyAnnualPct": 28.1896393922753
   },
   "TATNP": {
    "last": 550,
